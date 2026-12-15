@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 class Database
 {
     protected $conn;
@@ -81,6 +81,11 @@ class Database
         $stmt = $this->conn->prepare("DELETE FROM artikel WHERE id = ?");
         $stmt->bind_param("i", $id);
         return $stmt->execute();
+    }
+
+    public function getLastInsertId()
+    {
+        return $this->conn->insert_id;
     }
 
     public function close()

@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 require_once __DIR__ . "/class/Database.php";
 require_once __DIR__ . "/class/Form.php";
 
@@ -35,6 +35,7 @@ $routes = [
     "artikel/tambah" => __DIR__ . "/module/artikel/tambah.php",
     "artikel/ubah"   => __DIR__ . "/module/artikel/ubah.php",
     "artikel/hapus"  => __DIR__ . "/module/artikel/hapus.php",
+    "artikel/api-demo" => __DIR__ . "/module/artikel/api-demo.php",
 ];
 
 $routeKey = $module . "/" . $page;
@@ -54,3 +55,4 @@ if (isset($routes[$routeKey]) && file_exists($routes[$routeKey])) {
 
 include __DIR__ . "/template/footer.php";
 ?>
+
